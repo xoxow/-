@@ -1,2 +1,4 @@
 backtest/data/
 __pycache__/
+backtest/results/curves.pkl
+backtest/results/run.log
